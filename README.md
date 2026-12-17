@@ -7,6 +7,6 @@ My business card has an nfc tag so it can exchange info to a phone. It also has 
 The total price from JLCPCB is $84.97!!
 
 ## Screenshots
-![Schematic](Schem.png)
-![PCB Layout](PCB.png)
-![3D Model Preview](Model.png) 
+![Schematic](Photos/Schem.png)
+![PCB Layout](Photos/PCB.png)
+![3D Model Preview](Photos/Model.png) 
